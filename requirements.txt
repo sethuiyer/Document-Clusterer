@@ -1,0 +1,7 @@
+numpy==1.26.4
+scipy==1.11.4
+nltk==3.8.1
+sentence-transformers==2.7.0
+scikit-learn==1.4.2
+hdbscan==0.8.38.post1
+umap-learn==0.5.6
